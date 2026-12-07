@@ -1,0 +1,22 @@
+ECHO OFF
+TITLE CFF DATA INSTALL
+CLS
+ECHO Wait for a while!
+
+VER | FIND "Version 6.1"
+if errorlevel 1 goto LBL_END
+CLS
+ECHO Wait for a while!
+
+NET START MSSQL$CAESARCOMPDB
+CLS
+ECHO Wait for a while!
+C:\MUTSW\MUT3\SYSTEM\COMMON\REPRO_UPDATE.exe
+CLS
+ECHO Wait for a while!
+NET STOP MSSQL$CAESARCOMPDB
+CLS
+ECHO Wait for a while!
+
+:LBL_END
+EXIT

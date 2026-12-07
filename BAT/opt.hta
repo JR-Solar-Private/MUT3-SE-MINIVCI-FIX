@@ -1,0 +1,57 @@
+<html>
+<head>
+<HTA:APPLICATION SCROLL="no" CAPTION="no">
+    <title>M.U.T.-III Installer</title>
+
+    <script language="VBScript">
+    Sub getValue()
+        For i = 0 To document.form1.rdb.length - 1
+            if document.form1.rdb(i).checked then
+                choiced = document.form1.rdb(i).value
+            end if
+        Next
+	Set wsh = CreateObject("WScript.Shell")
+	path = wsh.ExpandEnvironmentStrings("%TEMP%")
+
+	Set fso = CreateObject("Scripting.FileSystemObject")
+	Set tso = fso.CreateTextFile(path & "\MUT_" & choiced & ".txt", true)
+	tso.Write(choiced)
+	tso.Close
+	window.close()
+    End Sub
+    Sub getCancel()
+rem	msgbox "Canceled"
+	Set wsh = CreateObject("WScript.Shell")
+	path = wsh.ExpandEnvironmentStrings("%TEMP%")
+	Set fso = CreateObject("Scripting.FileSystemObject")
+	if choiced = "" then
+		choiced = "MUT_Cancel"
+	end if
+	Set tso = fso.CreateTextFile(path & "\MUT_Cancel.txt", true)
+	tso.Write("MUT_Cancel")
+	tso.Close
+	window.close()
+    End Sub
+
+    </script>
+	<script language="JavaScript">
+	var win_Width=screen.width/2-200
+	var win_Height=screen.height/2-125
+	window.resizeTo(400,250);
+	window.moveTo(win_Width,win_Height);
+	</script>
+</head>
+
+<body>
+<form name="form1">
+    <p>Please select Destination.<br>
+        <input type="radio" name="rdb" value="GUAM" />GUAM / SAIPAN<br>
+        <input type="radio" name="rdb" value="MEXICO" />MEXICO<br>
+        <input type="radio" name="rdb" value="EXP" checked />Other<br>
+    </p><p>
+        <input type="button" value="Install" onClick="getValue()" />
+	<input type="button" value="Cancel" onClick="getCancel()" />
+    </p>
+</form>
+</body>
+</html>

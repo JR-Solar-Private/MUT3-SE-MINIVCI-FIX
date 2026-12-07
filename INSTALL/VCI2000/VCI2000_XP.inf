@@ -1,0 +1,90 @@
+;; VCI2000.inf
+;--------- Version Section ---------------------------------------------------
+
+[Version]
+Signature="$CHICAGO$"
+Provider=%ProviderName%
+
+Class=USB
+;ClassGUID={ff646f80-8def-11d2-9449-00105a075f6b}
+
+;--------- SourceDiskNames and SourceDiskFiles Section -----------------------
+
+[SourceDisksNames]
+1 = "Install Disk",Disk1,,WINDOWS\inf\
+
+[SourceDisksFiles]
+VCI2000.sys = 1,,
+
+;--------- ClassInstall/ClassInstall32 Section -------------------------------
+
+; 9X Style
+[ClassInstall]
+Addreg=Class_AddReg
+
+; NT Style
+[ClassInstall32]
+Addreg=Class_AddReg
+
+[Class_AddReg]
+HKR,,,,%DeviceClassName%
+HKR,,Icon,,"-18"
+
+;--------- DestinationDirs Section -------------------------------------------
+
+[DestinationDirs]
+VCI_Files_Driver = 10,System32\Drivers
+
+;--------- Manufacturer and Models Sections ----------------------------------
+
+[Manufacturer]
+%MfgName%=Mfg0
+
+[Mfg0]
+%DeviceDesc%=VCI_DDI, USB\VID_06D3&PID_2800
+
+;---------- DDInstall Sections -----------------------------------------------
+; --------- Windows 9X -----------------
+
+[VCI_DDI]
+CopyFiles=VCI_Files_Driver
+AddReg=VCI_9X_AddReg
+
+[VCI_9X_AddReg]
+HKR,,DevLoader,,*ntkern
+HKR,,NTMPDriver,,VCI2000.sys
+HKR, "Parameters", "BreakOnEntry", 0x00010001, 0
+
+; --------- Windows NT -----------------
+
+[VCI_DDI.NT]
+CopyFiles=VCI_Files_Driver
+AddReg=VCI_NT_AddReg
+
+[VCI_DDI.NT.Services]
+Addservice = VCI, 0x00000002, VCI_AddService
+
+[VCI_AddService]
+DisplayName    = %SvcDesc%
+ServiceType    = 1                  ; SERVICE_KERNEL_DRIVER
+StartType      = 3                  ; SERVICE_DEMAND_START
+ErrorControl   = 1                  ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %10%\System32\Drivers\VCI2000.sys
+
+[VCI_NT_AddReg]
+HKLM, "System\CurrentControlSet\Services\VCI\Parameters",\
+	"BreakOnEntry", 0x00010001, 0
+
+; --------- Files (common) -------------
+
+[VCI_Files_Driver]
+VCI2000.sys
+
+;--------- Strings Section ---------------------------------------------------
+
+[Strings]
+ProviderName="Mitsubishi Electric Corporation"
+MfgName="Mitsubishi Electric Corporation"
+DeviceDesc="Vehicle Communication Interface"
+DeviceClassName="V.C.I."
+SvcDesc="Universal USB Driver for V.C.I."

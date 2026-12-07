@@ -1,0 +1,80 @@
+﻿#BOM付きUTF-8で保存すること。
+#IDは頭3桁。順番はどうでもいいが、IDがダブらないこと。(後ろのIDが優先される）
+#最後に改行を入れておくこと
+000MUT-3 チェッカー
+001MUT-3 SEは、32Bit版 Windows10に対応しておりません。
+002このOSには対応していません。
+003MUT-3がインストールされていません。(フォルダなし)
+004MUT-3 SEがインストールされていません(フォルダなし)
+005レジストリに登録されているMUT-3バージョンが一致しない。(APP\00\TYPE)
+006レジストリに登録されているMUT-3バージョンが一致しない。(APP\01\VERSION)
+007レジストリに登録されているMUT-3バージョンが一致しない。(DB\VERSION)
+008MUT-3: CAESARCOMPDB2がありません。
+009MUT-3: CAESARCOMPDB2の日付が一致しません。
+010MUT-3: CAESARCOMPDB2_data.mdfがありません。
+011MUT-3: CAESARCOMPDB2_data.ldfがありません。
+012MUT-3: CFFDBがありません。
+013MUT-3: CFFDBの日付が一致しません。
+014MUT-3: CFFDB_data.mdがありません。
+015MUT-3: CFFDB_log.ldfがありません。
+016MUT-3: MUTMCBがありません。
+017MUT-3: MUTMCBの日付が一致しません。
+018MUT-3: MUTMCB_data.mdfがありません。
+019MUT-3: MUTMCB_log.ldfがありません。
+020MUT-3: CFF_INFO_TBL.mdbがありません。
+021MUT-3: CFF_INFO_TBL_Date.mdbの日付が一致しません。
+022MUT-3:MUTBREPRO10.dllがありません
+023MUT-3:MUTBREPRO20.dllがありません
+024MUT-3:MUTBREPRO40.dllがありません
+025MUT-3:MUTBREPRO50.dllがありません
+026MUT-3:MUTBREPRO60.dllがありません
+027MUT-3:MUTBREPRO70.dllがありません
+028MUT-3:OEM(S)フォルダが残っています。
+029MUT-3:OEM(N)フォルダが残っています。
+030MUT-3:MitsubishiComponentフォルダが消えています。
+031MUT-3: IEのCLASSID設定に異常があります。
+032MUT-3 SE:MutVciPassThru.dllがありません。
+033MUT-3 SE:MutVciPassThru.dllの日付が一致しません。
+034MUT-3 SE:MutVciPassThru.dllの容量が一致しません。
+035問題なし
+036MUT-3 SE:MUTVCIPT.dllがありません。
+037MUT-3 SE:MUTVCIPT.dllの日付が一致しません。
+038MUT-3 SE:MUTVCIPT.dllの容量が一致しません。
+039MUT-3 SE:MUTBREPRO10.dllがありません。
+040MUT-3 SE:MUTBREPRO10.dllの日付が一致しません。
+041MUT-3 SE:MUTBREPRO10.dllの容量が一致しません。
+042MUT-3 SE:MUTBREPRO20.dllがありません。
+043MUT-3 SE:MUTBREPRO20.dllの日付が一致しません。
+044MUT-3 SE:MUTBREPRO20.dllの容量が一致しません。
+045MUT-3 SE:MUTBREPRO40.dllがありません。
+046MUT-3 SE:MUTBREPRO40.dllの日付が一致しません。
+047MUT-3 SE:MUTBREPRO40.dllの容量が一致しません。
+048MUT-3 SE:MUTBREPRO50.dllがありません。
+049MUT-3 SE:MUTBREPRO50.dllの日付が一致しません。
+050MUT-3 SE:MUTBREPRO50.dllの容量が一致しません。
+051MUT-3 SE:MUTBREPRO60.dllがありません。
+052MUT-3 SE:MUTBREPRO60.dllの日付が一致しません。
+053MUT-3 SE:MUTBREPRO60.dllの容量が一致しません。
+054MUT-3 SE:MUTBREPRO70.dllがありません。
+055MUT-3 SE:MUTBREPRO70.dllの日付が一致しません。
+056MUT-3 SE:MUTBREPRO70.dllの容量が一致しません。
+057MUT-3 SE:CfgDataN.xmlがありません。
+058MUT-3 SE:CfgDataN.xmlの日付が一致しません。
+059MUT-3:Diag SW Verが一致しません。(APP\01)
+060MUT-3:Diag SW Verが一致しません。(DB)
+061MUT-3:MUT-3 Basic SW Verが一致しません。
+062MUT-3:MUT-3 SMV SW Verが一致しません。
+063MUT-3:INIファイル、MSB.cfgがありません。
+064MUT-3:INIファイル、SMVWNTP.cfgがありません。
+065MUT-3:INIファイル、STVWNTP.cfgがありません。
+066MUT-3 SE:FKK_Dataフォルダがありません。
+067MUT-3 SE:CdgDataフォルダがありません。
+068MUT-3 SE:Rpgdata\ENCフォルダがありません。
+069MUT-3 SE:OEM(S)データの個数が一致しません。(動作に問題なし)
+070MUT-3 SE:Rpgdata\OEMNフォルダがありません。
+071MUT-3 SE:OEM(N)データの個数が一致しません。(動作に問題なし)
+072MUT-3:MSB Verが一致しません。
+073MUT-3:SMV用更新情報のVerが一致しません。
+074MUT-3:STV用更新情報のVerが一致しません。
+075MUT-3 SE:CommonDB\VIN_Selection.exdfがありません
+076MUT-3 SE:CommonDB\VIN_Selection.exdfの日付が一致しません。

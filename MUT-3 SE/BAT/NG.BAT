@@ -1,0 +1,5 @@
+START NG_Disp.BAT
+EXIT
+
+
+

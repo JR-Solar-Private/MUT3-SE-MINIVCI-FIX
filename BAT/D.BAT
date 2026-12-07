@@ -1,0 +1,5 @@
+CD /D "%~dp0"
+ECHO OFF
+CLS
+START D_0.BAT
+EXIT

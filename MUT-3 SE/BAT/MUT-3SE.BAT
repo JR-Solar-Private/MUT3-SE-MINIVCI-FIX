@@ -1,0 +1,8 @@
+CD /D "%~dp0"
+echo off
+TITLE M.U.T.-III SE Reinstall (EXP)
+CD ..\..\INSTALL
+START MUT3INSTALL.exe /F.\INSTALL_NEW_SE.INI
+
+:LBL_END
+EXIT

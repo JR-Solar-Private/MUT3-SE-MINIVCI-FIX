@@ -1,0 +1,10 @@
+CD /D "%~dp0"
+echo off
+TITLE M.U.T.-III SE Reinstall (GUAM)
+
+CD ..\..\INSTALL
+
+START MUT3INSTALL.exe /F.\INSTALL_NEW_SE_U.INI
+
+:LBL_END
+EXIT

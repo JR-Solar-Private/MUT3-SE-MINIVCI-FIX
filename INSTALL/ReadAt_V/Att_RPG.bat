@@ -1,0 +1,16 @@
+ECHO OFF
+TITLE Preparation of The Copy
+CLS
+ECHO Wait for a while!
+IF NOT EXIST "C:\MUTSW\MUT3\" (GOTO LBL_XP)
+IF EXIST "C:\MUTSW\MUT3\RPGDATA" (
+ATTRIB -R -H "C:\MUTSW\MUT3\RPGDATA\*" /D /S
+ATTRIB -R -H "C:\MUTSW\MUT3\FKK_Data\*" /D /S)
+GOTO LBL_END
+:LBL_XP
+IF NOT EXIST "%ProgramFiles%\MUT3\" (GOTO LBL_END)
+IF EXIST "%ProgramFiles%\MUT3\RPGDATA" (
+ATTRIB -R -H "%ProgramFiles%\MUT3\RPGDATA\*" /D /S
+ATTRIB -R -H "%ProgramFiles%\MUT3\FKK_Data\*" /D /S)
+:LBL_END
+EXIT

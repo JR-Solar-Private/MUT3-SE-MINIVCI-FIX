@@ -1,0 +1,77 @@
+;	 \VCI2000.inf
+;        Created by GenINF. 
+; 
+[Version] 
+Signature = "$CHICAGO$" 
+Class=USB
+ClassGUID={36fc9e60-c465-11cf-8056-444553540000}
+Provider=%ME%
+DriverPackageDisplayName=V.C.I.
+CatalogFile=VCI2000.cat
+DriverVer=06/15/2015,1.2.0.3
+
+
+[DestinationDirs]
+VCI_Files_Driver = 10,System32\Drivers
+
+[SourceDisksNames]
+1=%Desc_x860%
+
+[SourceDisksFiles]
+VCI2000.sys=1,,
+
+[Manufacturer]
+%ME%=ME
+
+[ME]
+%DeviceDesc%=VCI_DDI,USB\VID_06D3&PID_2800
+
+[VCI_DDI]
+CopyFiles =VCI_Files_Driver
+
+[VCI_Files_Driver]
+VCI2000.sys
+
+[VCI_DDI.Services]
+AddService = VCI,0x00000002,VCI_AddService
+
+[VCI_AddService]
+DisplayName = %SvcDesc%
+ServiceType = 1			;%SERVICE_KERNEL_DRIVER%
+StartType = 3			;%SERVICE_DEMAND_START%
+ErrorControl = 1		;%SERVICE_ERROR_NORMAL%
+ServiceBinary = %10%\System32\Drivers\VCI2000.sys
+
+[VCI.Files] 
+VCI2000.sys
+
+[VCI_EventLog_Inst] 
+AddReg = VCI_EventLog_Inst.AddReg 
+ 
+[VCI_EventLog_Inst.AddReg] 
+HKR,,EventMessageFile,%REG_EXPAND_SZ%,"%%SystemRoot%%\System32\IoLogMsg.dll" 
+HKR,,TypesSupported,%REG_DWORD%,7
+
+
+[Strings]
+;  *******Localizable St rings******* 
+ME= "Mitsubishi Electric Corporation" 
+Desc_x860= "Mitsubishi Electric USB drivers" 
+DeviceDesc= "Vehicle Communication Interface" 
+SvcDesc= "Universal USB Driver for V.C.I."
+;  *******Non Localizable Strings******* 
+
+SERVICE_BOOT_START = 0x0
+SERVICE_SYSTEM_START = 0x1
+SERVICE_AUTO_START = 0x2
+SERVICE_DEMAND_START = 0x3
+SERVICE_DISABLED = 0x4
+
+SERVICE_KERNEL_DRIVER = 0x1
+SERVICE_ERROR_IGNORE = 0x0
+SERVICE_ERROR_NORMAL = 0x1
+SERVICE_ERROR_SEVERE = 0x2
+SERVICE_ERROR_CRITICAL = 0x3
+
+REG_EXPAND_SZ = 0x00020000
+REG_DWORD = 0x00010001

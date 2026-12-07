@@ -1,0 +1,2 @@
+START NG.BAT
+EXIT
