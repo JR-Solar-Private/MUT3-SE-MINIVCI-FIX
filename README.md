@@ -30,9 +30,11 @@ The launcher (`LAUNCH.PS1`) starts MUT with the original DLL, waits for the main
 
 ## Usage
 
-1. Download Repo as a .ZIP, extract and run MUT3_Install.bat. The fix runs automatically. (If you see "WARNING: The files listed above are missing or have the wrong size." in the Command Line, run again with your Anti-Virus off for a little bit or allow put the driver in the allowed list)
+(Made for Windows 7 SP1 x86, but also confirmed working on: Windows 7 SP1 x64, Windows 10 22H2 x86, Windows 10 22H2 x64) (WILL NOT RUN ON WINDOWS 11!)
+
+1. Download Repo as a .ZIP, extract and run MUT3_Install.bat. The fix runs automatically. (If you see "WARNING: The files listed above are missing or have the wrong size." in the Command Line, run again with your Anti-Virus off for a little bit or put the driver in the allowed list)
 2. Connect the Mini VCI cable and turn the ignition on.
-3. Open the red **M.U.T.-3_SE** icon, wait a few seconds after the main menu appears, then click **STV**.
+3. Open the red **M.U.T.-3_SE** icon, wait a 10 seconds after the main menu appears and starts responding, then click **STV**.
 4. When asked *"V.C.I.-Lite is not connected. Is V.C.I. used?"*, click the **check mark**. This prompt is normal and means the cable opened.
 
 A log is written to `C:\MUTSW_SE\fix.log`.
