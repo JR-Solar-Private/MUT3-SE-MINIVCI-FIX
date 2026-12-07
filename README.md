@@ -1,4 +1,4 @@
-# MUT-III SE Mini VCI Fix
+# MUT-III SE Mini VCI J2534 Fix
 
 Install-time patch that lets **M.U.T.-III SE** talk to a generic **Mini VCI (J2534)** cable on Windows.
 
