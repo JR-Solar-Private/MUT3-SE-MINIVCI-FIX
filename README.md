@@ -4,7 +4,7 @@ Install-time patch that lets **M.U.T.-III SE** talk to a generic **Mini VCI (J25
 
 M.U.T.-III SE ignores registered J2534 drivers and only loads its own `MutVciPassThru.dll`. This fix adds a J2534 shim, the missing runtimes, and a launcher that swaps the shim in after MUT's startup file check, so the stock red `M.U.T.-3_SE` icon works with a Mini VCI cable.
 
-> Tested on a 2009 Lancer (CY4A, 4B11, CVT) with MUT-III SE on Windows 7 SP1 x86.
+> Tested on a 2009 Lancer (CY4A, 4B11, CVT) on Windows 7 SP1 x86.
 
 ## What it does
 
